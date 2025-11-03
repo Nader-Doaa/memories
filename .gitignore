@@ -1,0 +1,75 @@
+# ==================== Secure Memory Book - .gitignore ====================
+# This file tells Git which files to ignore when uploading to GitHub
+
+# ==================== Old/Unused Files ====================
+# النسخة القديمة غير المحمية
+index.html
+script.js
+
+# Service Worker غير المستخدم
+sw.js
+
+# ==================== Documentation (Optional) ====================
+# يمكن الاحتفاظ بها محلياً فقط
+README.md
+QUICKSTART.md
+FEATURES.md
+CHANGELOG.md
+MOBILE_SETUP.md
+DEPLOY_ONLINE.md
+SHARING_GUIDE.md
+HOW_TO_SHARE.txt
+SECURE_DEPLOYMENT_GUIDE.md
+SECURITY_EXPLAINED.md
+QUICKSTART_SECURE_AR.md
+CHANGES_v3.0.md
+FIXES_v3.1.md
+UPDATE_v4.0_OLD_DESIGN.md
+FIXES_v4.1.md
+GITHUB_DEPLOYMENT.md
+FILES_TO_KEEP_AND_DELETE.md
+
+# ملفات عربية
+اقرأني_أولاً.txt
+تم_الإصلاح.txt
+تم_التحديث_v4.txt
+تم_الإصلاح_v4.1.txt
+رفع_على_GitHub.txt
+
+# ==================== System Files ====================
+# ملفات النظام
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==================== Node/NPM (if used) ====================
+node_modules/
+package-lock.json
+yarn.lock
+
+# ==================== Backup Files ====================
+*.bak
+*.backup
+*.old
+*.tmp
+
+# ==================== Personal Data ====================
+# ملفات البيانات الشخصية (إذا كنت تختبر محلياً)
+*.json
+# لكن إذا كنت تريد رفع أمثلة، أزل السطر أعلاه
+
+# ==================== IMPORTANT ====================
+# الملفات التي سيتم رفعها فقط:
+# - index-secure.html
+# - script-secure.js
+# - crypto-utils.js
+# - style.css
+# - auth.css
+# - README_SECURE.md (اختياري)
